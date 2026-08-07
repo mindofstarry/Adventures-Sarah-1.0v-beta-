@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bunlcjs6qu0ax"]
+
+[ext_resource type="Texture2D" uid="uid://be6mf3injeuh7" path="res://FrameforText.png" id="1_22env"]
+[ext_resource type="Script" uid="uid://cjtkqheea5fph" path="res://Thebegin.gd" id="2_r5ibi"]
+
+[node name="GlobalUI" type="CanvasLayer" unique_id=1638661655]
+
+[node name="DarkOverlay" type="TextureRect" parent="." unique_id=2061593477]
+process_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -816.0
+offset_top = -412.0
+offset_right = 713.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("1_22env")
+script = ExtResource("2_r5ibi")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="DarkOverlay" unique_id=17983886]
+z_index = 300
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 223.0
+offset_top = 180.0
+offset_right = 585.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "Something"
+
+[node name="Button" type="Button" parent="DarkOverlay" unique_id=791672223]
+z_index = 450
+layout_mode = 0
+offset_left = 1236.0
+offset_top = 250.00002
+offset_right = 1328.0
+offset_bottom = 317.0
+theme_override_font_sizes/font_size = 45
+text = "skip"
+flat = true
+
+[connection signal="pressed" from="DarkOverlay/Button" to="DarkOverlay" method="_on_button_pressed"]

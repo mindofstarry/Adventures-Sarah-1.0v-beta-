@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cpdsbgi0w7wr4"]
+
+[ext_resource type="PackedScene" uid="uid://c3n7wu4ik22xw" path="res://Scenes/Sarah.tscn" id="1_y78vo"]
+[ext_resource type="Script" uid="uid://7djtounwc0yl" path="res://Scenes/sarah.gd" id="2_sho6j"]
+
+[node name="Node2D" type="Node2D" unique_id=1364542508]
+
+[node name="CharacterBody2D" parent="." unique_id=155216466 instance=ExtResource("1_y78vo")]
+script = ExtResource("2_sho6j")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1285248357]
+zoom = Vector2(4, 4)

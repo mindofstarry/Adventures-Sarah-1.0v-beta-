@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://b7skdpx2h8o2r"]
+
+[ext_resource type="Script" uid="uid://buc8j8g5bcndu" path="res://TransitionOverlay.gd" id="1_cbxmp"]
+[ext_resource type="Texture2D" uid="uid://da04xhvogdwsn" path="res://AnimationScene.png" id="2_ag587"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ieuyi"]
+atlas = ExtResource("2_ag587")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbmbs"]
+atlas = ExtResource("2_ag587")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_byt5b"]
+atlas = ExtResource("2_ag587")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6rvi"]
+atlas = ExtResource("2_ag587")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rk61g"]
+atlas = ExtResource("2_ag587")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evoao"]
+atlas = ExtResource("2_ag587")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r12ov"]
+atlas = ExtResource("2_ag587")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76xaa"]
+atlas = ExtResource("2_ag587")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abi60"]
+atlas = ExtResource("2_ag587")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bidf1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ieuyi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbmbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_byt5b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6rvi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rk61g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_evoao")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r12ov")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76xaa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abi60")
+}],
+"loop": true,
+"name": &"AnimationofScene ",
+"speed": 4.0
+}]
+
+[node name="TransitionOverlay" type="Control" unique_id=577554974]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.9999995
+offset_right = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(10, 10)
+script = ExtResource("1_cbxmp")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1929899148]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -577.69995
+offset_top = -268.09998
+offset_right = -577.69995
+offset_bottom = -268.09998
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationScene" type="AnimatedSprite2D" parent="." unique_id=431639332]
+z_index = 5
+position = Vector2(122.4, 27.5)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_bidf1")
+animation = &"AnimationofScene "
+autoplay = "AnimationofScene "
+frame_progress = 0.24346544
+centered = false
+metadata/_aseprite_wizard_interface_config_ = {
+"animation_section": false,
+"pending_changes": {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "",
+"source_uid": -1
+}
+}

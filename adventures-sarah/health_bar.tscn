@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://f0ya38mr5tgn"]
+
+[ext_resource type="Texture2D" uid="uid://bw2grotu348ig" path="res://HealthBar.png" id="1_kdjhy"]
+[ext_resource type="Texture2D" uid="uid://bdglvkevw7pxx" path="res://EmpthyHealthBar.png" id="1_srckl"]
+[ext_resource type="Script" uid="uid://ckkmvkf2ps6uw" path="res://Scenes/healt_bar.gd" id="2_srckl"]
+
+[node name="HealthBar" type="TextureProgressBar" unique_id=413703072]
+offset_left = -4.0
+offset_top = 854.0
+offset_right = 60.0
+offset_bottom = 918.0
+scale = Vector2(8, 8)
+value = 100.0
+texture_under = ExtResource("1_srckl")
+texture_progress = ExtResource("1_kdjhy")
+tint_progress = Color(1, 0.16862746, 0, 1)
+script = ExtResource("2_srckl")

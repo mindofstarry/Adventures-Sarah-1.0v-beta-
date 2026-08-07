@@ -1,0 +1,231 @@
+[gd_scene format=3 uid="uid://5yo6nahb33rk"]
+
+[ext_resource type="Script" uid="uid://cqjscejorwfde" path="res://control.gd" id="1_7r1g0"]
+[ext_resource type="Texture2D" uid="uid://r21sfa7f3vtv" path="res://NEWGANEbutton.png" id="3_cqjrg"]
+[ext_resource type="Texture2D" uid="uid://dmjb35l2lwpsn" path="res://Settings.png" id="3_e2xy7"]
+[ext_resource type="Texture2D" uid="uid://xgwwpcdrj1di" path="res://Exit.png" id="4_fimr5"]
+[ext_resource type="Texture2D" uid="uid://bc016carrv4mu" path="res://LogotipofChannelSubscribe.png" id="5_u7cqb"]
+[ext_resource type="Texture2D" uid="uid://c6pp00tjtbdux" path="res://Doit.png" id="6_e2xy7"]
+[ext_resource type="Script" uid="uid://dirjaw0275qwk" path="res://PointLight2.gd" id="7_cqjrg"]
+[ext_resource type="Texture2D" uid="uid://dhu4wwbg647na" path="res://YoutubeChannel.png" id="8_fimr5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fimr5"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(0, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u7cqb"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(256, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afec1"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(512, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31qfy"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(768, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qie43"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(1024, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61cf8"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(1280, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnncn"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(1536, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3fnrj"]
+atlas = ExtResource("6_e2xy7")
+region = Rect2(1792, 0, 256, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m04lp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fimr5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u7cqb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afec1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31qfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qie43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61cf8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rnncn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3fnrj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_fimr5"]
+light_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_7r1g0"]
+offsets = PackedFloat32Array(0.23664123, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0.48178947, 0.48178947, 0.48178947, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_cqjrg"]
+gradient = SubResource("Gradient_7r1g0")
+width = 512
+height = 512
+fill = 1
+fill_from = Vector2(0.9897436, 0.53846157)
+fill_to = Vector2(0.10769231, 0.51794875)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_31qfy"]
+blend_mode = 4
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cqjrg"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_u7cqb"]
+blend_mode = 4
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_qie43"]
+blend_mode = 4
+
+[node name="MainMenu" type="Control" unique_id=1889098197]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7r1g0")
+
+[node name="AnimationMainMenu" type="AnimatedSprite2D" parent="." unique_id=1215664240]
+z_index = 1
+position = Vector2(1603, 741)
+scale = Vector2(8.46289, 7.1328125)
+sprite_frames = SubResource("SpriteFrames_m04lp")
+autoplay = "default"
+frame = 3
+frame_progress = 0.00822254
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": false,
+"pending_changes": {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "",
+"source_uid": -1
+}
+}
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2053302025]
+z_index = 1
+color = Color(0.12914726, 0.12917045, 0.22090197, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1536272780]
+z_index = 15
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1209.0
+offset_right = 266.0
+offset_bottom = 1273.0
+texture = ExtResource("8_fimr5")
+
+[node name="TextureRect2" type="TextureRect" parent="TextureRect" unique_id=1595309313]
+layout_mode = 0
+offset_left = 183.0
+offset_right = 439.0
+offset_bottom = 64.0
+texture = ExtResource("5_u7cqb")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=860193556]
+layout_mode = 0
+offset_left = -35.0
+offset_right = 3885.0
+offset_bottom = 2398.0
+
+[node name="BlizzardParticles" type="CPUParticles2D" parent="ColorRect2" unique_id=1356538036]
+z_index = 44
+material = SubResource("CanvasItemMaterial_fimr5")
+position = Vector2(2117, 226)
+scale = Vector2(2.0799952, 1)
+amount = 3000
+lifetime = 5.0
+emission_shape = 3
+emission_rect_extents = Vector2(1000, 400)
+direction = Vector2(-1, 0)
+spread = 15.0
+gravity = Vector2(-100, 150)
+initial_velocity_min = 200.0
+initial_velocity_max = 400.0
+scale_amount_min = 4.0
+scale_amount_max = 8.0
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=406303856]
+z_index = 2
+position = Vector2(1095, 226.00005)
+scale = Vector2(10.925781, 7.757813)
+energy = 2.0
+texture = SubResource("GradientTexture2D_cqjrg")
+script = ExtResource("7_cqjrg")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1701247897]
+modulate = Color(1, 1, 1, 0.7058824)
+z_index = 50
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 138.0
+offset_right = -892.0
+offset_bottom = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+mouse_filter = 0
+
+[node name="NewGameButton" type="Button" parent="VBoxContainer" unique_id=1875037756]
+z_index = 50
+material = SubResource("CanvasItemMaterial_31qfy")
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+mouse_filter = 1
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_cqjrg")
+icon = ExtResource("3_cqjrg")
+flat = true
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer" unique_id=1489627907]
+z_index = 50
+material = SubResource("CanvasItemMaterial_u7cqb")
+layout_mode = 2
+mouse_filter = 1
+icon = ExtResource("3_e2xy7")
+flat = true
+
+[node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=846781620]
+z_index = 52
+material = SubResource("CanvasItemMaterial_qie43")
+use_parent_material = true
+layout_mode = 2
+mouse_filter = 1
+icon = ExtResource("4_fimr5")
+flat = true
+
+[connection signal="pressed" from="VBoxContainer/NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

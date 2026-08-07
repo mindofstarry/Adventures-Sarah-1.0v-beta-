@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dn65i4sqjb7m5"]
+
+[ext_resource type="Script" uid="uid://vl1y3jygmbpu" path="res://LoveAxe.gd" id="1_bgpiu"]
+[ext_resource type="Texture2D" uid="uid://d0kh0xhc3gfpt" path="res://love_axe.png" id="2_acb6m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_acb6m"]
+
+[node name="LoveAxePickup" type="Area2D" unique_id=286075542]
+script = ExtResource("1_bgpiu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1228131616]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1150370551]
+shape = SubResource("RectangleShape2D_acb6m")
+
+[node name="LoveAxe" type="Sprite2D" parent="." unique_id=1272325471]
+position = Vector2(0, 5)
+texture = ExtResource("2_acb6m")

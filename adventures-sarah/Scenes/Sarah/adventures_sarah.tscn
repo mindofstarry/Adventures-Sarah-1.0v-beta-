@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://x4sq1itr7ees"]
+
+[ext_resource type="PackedScene" uid="uid://x4sq1itr7ees" path="res://Data/adventures_sarah.tscn" id="1_qshrn"]
+
+[node name="Adventures Sarah" unique_id=1431509180 instance=ExtResource("1_qshrn")]
+
+[node name="CharacterBody2D" parent="." index="0" unique_id=155216466]
+position = Vector2(0, 0)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" index="2" unique_id=402579039]
+zoom = Vector2(4, 4)
