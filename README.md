@@ -37,7 +37,7 @@ State & Inventory Management (`GlobalData.gd`, `InventoryManager.gd`, `inventory
 
 1) I programmed a global state-management framework (`GlobalData.gd`) to handle persistent global singletons, tracking critical binary flags (`is_past_midnight`, `is_enemy_alive`).
 
-2) Abstracted the dedicated mechanics (`InventoryManager.gd` \& `inventory.gd`) into modular, encapsulated components, ensuring subsequent system expansion occurs without computational degradation or memory allocation leakage.
+2) Abstracted the dedicated mechanics (`InventoryManager.gd`, `inventory.gd`) into modular, encapsulated components, ensuring subsequent system expansion occurs without computational degradation or memory allocation leakage.
 
 
 Timed Midnight Trigger:
