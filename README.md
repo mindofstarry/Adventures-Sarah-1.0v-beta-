@@ -22,9 +22,9 @@ I built completely from an empty repository, the project separates underlying ga
 
 Dynamic Day/Night Cycle (`day_night_cycle.gd`):
 
-1) I engineered a decoupled environment orchestration system (`day\_night\_cycle.gd`) that dynamically alters ambient luminescence profiles, localized tile maps, and hostile visibility coefficients predicated on a granular time-step matrix.
+1) I engineered a decoupled environment orchestration system (`day\night\cycle.gd`) that dynamically alters ambient luminescence profiles, localized tile maps, and hostile visibility coefficients predicated on a granular time-step matrix.
 
-2) I used smooth interpolation so visual lighting transitions cleanly without disrupting underlying game states.
+2) I used smooth interpolation so lighting transitions cleanly without disrupting underlying game states.
 
 
 Enemy AI & Pursuit:
@@ -35,7 +35,7 @@ Enemy AI & Pursuit:
 
 State & Inventory Management (`GlobalData.gd`, `InventoryManager.gd`, `inventory.gd`):
 
-1) I programmed a global state-management framework (`GlobalData.gd`) to handle persistent global singletons, tracking critical binary flags (`is\_past\_midnight`, `is\_enemy\_alive`).
+1) I programmed a global state-management framework (`GlobalData.gd`) to handle persistent global singletons, tracking critical binary flags (`is_past_midnight`, `is_enemy_alive`).
 
 2) Abstracted the dedicated mechanics (`InventoryManager.gd` \& `inventory.gd`) into modular, encapsulated components, ensuring subsequent system expansion occurs without computational degradation or memory allocation leakage.
 
